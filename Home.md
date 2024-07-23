@@ -1,4 +1,4 @@
-Welcome to the cyber-security-placement-training wiki!
+Welcome to the BURP SUITE wiki!
 DAY 2-BURP SUITE
 
 STEP 1: GO TO BURP SUITE
